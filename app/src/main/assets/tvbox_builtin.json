@@ -1,0 +1,4 @@
+{
+  "sites": [],
+  "note": "自带 TVBox 配置槽位：sites 里放 type=1 的苹果CMS接口（key/name/type/api），或在「我的」填 TVBox 配置 URL / CMS api 基址覆盖。type=3 远程 spider.jar 不执行。"
+}
